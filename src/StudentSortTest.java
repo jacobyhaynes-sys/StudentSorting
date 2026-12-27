@@ -15,13 +15,13 @@ public class StudentSortTest{
         System.out.println("Student Sorting Program");
         System.out.println("-----------------------");
         System.out.println("Total Students: " + students.size());
-        System.out.println("");
+        System.out.println();
 
         for(Student student: students){
             System.out.println("Roll No: " + student.getRollno());
             System.out.println("Name: " + student.getName());
             System.out.println("Address: " + student.getAddress());
-            System.out.println("");
+            System.out.println();
         }   
     }
 }
