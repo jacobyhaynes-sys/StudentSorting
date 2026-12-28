@@ -25,21 +25,35 @@ public class StudentSortTest{
         }
         
         NameComparator newComparator = new NameComparator();
-            int result_0 = newComparator.compare(
-            students.get(0), students.get(1)
+            int result_0 = newComparator.compare(students.get(0), students.get(1)
             ); 
-            int result_1 = newComparator.compare(
-            students.get(1), students.get(0)
+            int result_1 = newComparator.compare(students.get(1), students.get(0)
             );
-            int result_2 = newComparator.compare(
-            students.get(0), students.get(0)
+            int result_2 = newComparator.compare(students.get(0), students.get(0)
         );
-        
+
+        RollNoComparator noComparator = new RollNoComparator();
+            int resultrN0 = noComparator.compare(students.get(0), students.get(1)
+            );
+            int resultrN1 = noComparator.compare(students.get(1), students.get(0)
+            );
+            int resultrN2 = noComparator.compare(students.get(0), students.get(0)
+        );
+
+
         System.out.println("Name Comparator Tests");
         System.out.println("---------------------");
-        System.out.println(studentName[0] + " vs " + studentName[1] + ": " + result_0);
-        System.out.println(studentName[1] + " vs " + studentName[0] + ": " + result_1);
-        System.out.println(studentName[0] + " vs " + studentName[0] + ": " + result_2);
+        System.out.println(students.get(0).getName() + " vs " + students.get(1).getName() + ": " + result_0);
+        System.out.println(students.get(1).getName() + " vs " + students.get(0).getName() + ": " + result_1);
+        System.out.println(students.get(0).getName() + " vs " + students.get(0).getName() + ": " + result_2);
+        
+        System.out.println();
 
-    }
+        System.out.println("RollNo Comparator Test");
+        System.out.println("----------------------");
+        System.out.println(students.get(0).getRollno() + " vs " + students.get(1).getRollno() + ": " + resultrN0);
+        System.out.println(students.get(1).getRollno() + " vs " + students.get(0).getRollno() + ": " + resultrN1);
+        System.out.println(students.get(0).getRollno() + " vs " + students.get(0).getRollno() + ": " + resultrN2);
+       
+    }   
 }
