@@ -22,6 +22,24 @@ public class StudentSortTest{
             System.out.println("Name: " + student.getName());
             System.out.println("Address: " + student.getAddress());
             System.out.println();
-        }   
+        }
+        
+        NameComparator newComparator = new NameComparator();
+            int result_0 = newComparator.compare(
+            students.get(0), students.get(1)
+            ); 
+            int result_1 = newComparator.compare(
+            students.get(1), students.get(0)
+            );
+            int result_2 = newComparator.compare(
+            students.get(0), students.get(0)
+        );
+        
+        System.out.println("Name Comparator Tests");
+        System.out.println("---------------------");
+        System.out.println(studentName[0] + " vs " + studentName[1] + ": " + result_0);
+        System.out.println(studentName[1] + " vs " + studentName[0] + ": " + result_1);
+        System.out.println(studentName[0] + " vs " + studentName[0] + ": " + result_2);
+
     }
 }
